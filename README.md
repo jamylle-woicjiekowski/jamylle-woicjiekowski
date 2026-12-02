@@ -1,8 +1,8 @@
 <div align="center">
 
-# 👋 Olá! Eu sou a Jamylle Woicjiekowski
+# Jamylle Woicjiekowski
 
-🎀 **17 anos** • 💻 Desenvolvedora em formação • 🇧🇷 Brasil
+ **17 anos** • 💻 Desenvolvedora em formação • 🇧🇷 Brasil
 
 [![GitHub followers](https://img.shields.io/github/followers/jamylle-woicjiekowski?style=for-the-badge&logo=github&logoColor=white&color=FF69B4)](https://github.com/jamylle-woicjiekowski)
 [![Profile Views](https://komarev.com/ghpvc/?username=jamylle-woicjiekowski&style=for-the-badge&color=ff69b4)](https://github.com/jamylle-woicjiekowski)
@@ -11,10 +11,9 @@
 
 ## 💖 Sobre mim
 
-- 🌱 Estou constantemente aprendendo e evoluindo na programação
+-  Estou constantemente aprendendo e evoluindo na programação
 - 💻 Gosto de criar projetos práticos e desenvolver minhas habilidades
-- 🎯 Objetivo: continuar crescendo como desenvolvedora
-- ✨ Curiosidade: adoro transformar ideias em código
+- Gosto de falar e dar palestras de diversos tipos
 
 ## 🚀 Linguagens e tecnologias
 
@@ -40,14 +39,8 @@
 
 </div>
 
-## 📊 Estatísticas do GitHub
 
-<div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=jamylle-woicjiekowski&show_icons=true&theme=rose_pine&include_all_commits=true&count_private=true&hide_border=true" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jamylle-woicjiekowski&layout=compact&langs_count=8&theme=rose_pine&hide_border=true" />
-
-</div>
 
 ## 📫 Contato
 
