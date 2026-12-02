@@ -4,8 +4,6 @@
 
  **17 anos** • 💻 Desenvolvedora em formação • 🇧🇷 Brasil
 
-[![GitHub followers](https://img.shields.io/github/followers/jamylle-woicjiekowski?style=for-the-badge&logo=github&logoColor=white&color=FF69B4)](https://github.com/jamylle-woicjiekowski)
-[![Profile Views](https://komarev.com/ghpvc/?username=jamylle-woicjiekowski&style=for-the-badge&color=ff69b4)](https://github.com/jamylle-woicjiekowski)
 
 </div>
 
