@@ -36,9 +36,10 @@
 
 </div>
 
-´´´ php
-$nome = "Pão dos Pobres";
-echo $nome;
+ ```php
+  $nome = "Pão dos Pobres";
+  echo $nome;
+```
 
 
 
