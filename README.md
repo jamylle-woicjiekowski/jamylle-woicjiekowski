@@ -17,7 +17,7 @@
 
 <div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=php,python,html,css,js,mysql&theme=light)](https://skillicons.dev)
+<img src ="https://skillicons.dev/icons?i=php,python,html,css,js,mysql&theme=light)](https://skillicons.dev"
 
 </div>
 
